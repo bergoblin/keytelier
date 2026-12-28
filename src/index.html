@@ -1,0 +1,20 @@
+<!doctype html>
+<!--
+  {{NAME}} {{VERSION}} - {{HOME}}
+  Copyright 2026 {{AUTHOR}}. GPL-3.0-only: the source code is at the address above.
+  It includes the fonts Inter, Nunito and Space Grotesk, under the SIL Open Font License 1.1.
+-->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- No network access at all: what the app reads stays on this computer. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{HASH}}'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>{{NAME}}</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="module">{{JS}}</script>
+</body>
+</html>
